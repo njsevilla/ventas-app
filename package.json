@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3001",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write ."
   },
   "dependencies": {
-    "componente-sevilla-ui": "git+https://github.com/njsevilla/componente-sevilla-ui.git",
+    "componente-sevilla-ui": "github:njsevilla/componente-sevilla-ui",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -33,4 +33,4 @@
       "componente-sevilla-ui": "git+https://github.com/njsevilla/componente-sevilla-ui.git"
     }
   }
-} 
+}
